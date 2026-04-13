@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoang Hoa Phan | Resume</title>
+  <style>
+    :root{
+      --bg:#f4f4f4;
+      --text:#2f3338;
+      --muted:#6b7280;
+      --line:#cfd4da;
+      --card:#ffffff;
+      --accent:#222831;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height:1.5;
+    }
+
+    .page{
+      max-width: 980px;
+      margin: 40px auto;
+      background: var(--card);
+      padding: 48px 56px 56px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+
+    .header{
+      text-align:center;
+      margin-bottom: 28px;
+    }
+
+    .logo{
+      width: 92px;
+      height: 92px;
+      border: 2px solid #555;
+      border-radius: 50%;
+      margin: 0 auto 18px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    h1{
+      margin:0;
+      font-size: 3rem;
+      letter-spacing: 1px;
+      color: var(--accent);
+    }
+
+    .contact{
+      margin-top: 10px;
+      color: #4b5563;
+      font-size: 1.05rem;
+    }
+
+    .contact span{
+      display:inline-block;
+      margin: 0 10px;
+    }
+
+    .section{
+      margin-top: 30px;
+    }
+
+    .section-title{
+      display:flex;
+      align-items:center;
+      gap:16px;
+      margin-bottom: 16px;
+    }
+
+    .section-title h2{
+      margin:0;
+      font-size: 1.9rem;
+      color: var(--accent);
+    }
+
+    .section-title::after{
+      content:"";
+      height:1px;
+      background: var(--line);
+      flex:1;
+      transform: translateY(2px);
+    }
+
+    p{
+      margin:0;
+      font-size: 1.06rem;
+    }
+
+    .skills-grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 60px;
+    }
+
+    ul{
+      margin:0;
+      padding-left: 22px;
+      font-size: 1.06rem;
+    }
+
+    .experience-item{
+      display:grid;
+      grid-template-columns: 330px 1fr;
+      gap: 30px;
+      margin-top: 8px;
+    }
+
+    .job-meta h3,
+    .edu-item h3{
+      margin:0;
+      font-size: 1.35rem;
+      font-weight: 400;
+    }
+
+    .job-title{
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .date{
+      font-style: italic;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .edu-item{
+      margin-top: 8px;
+    }
+
+    .degree{
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .languages{
+      margin-top: 6px;
+      display:grid;
+      gap: 14px;
+    }
+
+    .language-name{
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+
+    .level-bar{
+      display:flex;
+      gap: 6px;
+      margin-bottom: 2px;
+    }
+
+    .level-bar span{
+      width: 92px;
+      height: 14px;
+      background: #d9dde2;
+      display:inline-block;
+    }
+
+    .level-bar .filled{
+      background: #39424c;
+    }
+
+    .level-label{
+      color: #4b5563;
+      font-size: 0.98rem;
+    }
+
+    @media (max-width: 760px){
+      .page{
+        margin:0;
+        padding: 28px 20px 36px;
+      }
+
+      h1{
+        font-size: 2.1rem;
+      }
+
+      .experience-item{
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .skills-grid{
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .contact span{
+        display:block;
+        margin: 4px 0;
+      }
+
+      .level-bar span{
+        width: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="logo">HP</div>
+      <h1>HOANG HOA PHAN</h1>
+      <div class="contact">
+        <span>hoangghoa.contact@gmail.com</span>
+        <span>7143317386</span>
+        <span>Westminster, CA 92683</span>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="section-title"><h2>Summary</h2></div>
+      <p>
+        Dedicated cashier with proven skills in customer service and team collaboration.
+        Efficient in handling transactions and assisting customers, ready to contribute to a fast-paced environment.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><h2>Skills</h2></div>
+      <div class="skills-grid">
+        <ul>
+          <li>Point of sale</li>
+          <li>Cash handling</li>
+          <li>Customer service</li>
+          <li>Customer engagement</li>
+        </ul>
+        <ul>
+          <li>Inventory management</li>
+          <li>Sales reporting</li>
+          <li>Team collaboration</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><h2>Experience</h2></div>
+      <div class="experience-item">
+        <div class="job-meta">
+          <h3>Regal Cinemas | Westminster, California</h3>
+          <div class="job-title">Cashier</div>
+          <div class="date">06/2025 - 08/2025</div>
+        </div>
+        <div>
+          <ul>
+            <li>Operated cash register, processing customer transactions with accuracy and speed.</li>
+            <li>Handled cash, credit, and gift card payments accurately and securely.</li>
+            <li>Assisted customers with movie selections, enhancing their experience by providing detailed information on showtimes.</li>
+            <li>Collaborated with team members, facilitating seamless operations during peak hours.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><h2>Education and Training</h2></div>
+      <div class="edu-item">
+        <h3>California State University Long Beach | Long Beach, CA</h3>
+        <div class="degree">Bachelor of Science in Computer Science</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><h2>Languages</h2></div>
+      <div class="languages">
+        <div>
+          <div class="language-name">Vietnamese</div>
+          <div class="level-bar">
+            <span class="filled"></span>
+            <span class="filled"></span>
+            <span class="filled"></span>
+            <span class="filled"></span>
+            <span class="filled"></span>
+          </div>
+          <div class="level-label">Native / Bilingual</div>
+        </div>
+
+        <div>
+          <div class="language-name">Chinese (Mandarin)</div>
+          <div class="level-bar">
+            <span class="filled"></span>
+            <span class="filled"></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="level-label">Limited</div>
+        </div>
+
+        <div>
+          <div class="language-name">English</div>
+          <div class="level-bar">
+            <span class="filled"></span>
+            <span class="filled"></span>
+            <span class="filled"></span>
+            <span class="filled"></span>
+            <span></span>
+          </div>
+          <div class="level-label">Full Professional</div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
